@@ -3,7 +3,8 @@
 # Poker Club Management
 **2026**
 
-**Теги:** UI/UX, entertainment, Web
+[pokercm.com/](https://pokercm.com/)
+UI/UX, entertainment, Web
 
 ![Обложка проекта Poker Club Management](../images/poker-main.jpg)
 
