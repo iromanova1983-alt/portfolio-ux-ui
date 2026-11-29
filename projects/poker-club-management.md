@@ -3,7 +3,8 @@
 # Poker Club Management
 **2026**
 
-[pokercm.com/](https://pokercm.com/)
+[pokercm.com](https://pokercm.com/)
+
 [Кейс проекта от 365 Media Group на Tagline](https://tagline.ru/365-mg/cases/karty-na-stol--kak-obnovitj-sayt-s-100-mln-prizovyh--20-letney-istoriey-i-600-tysyachami-zriteley/)
 
 UI/UX, entertainment, Web
